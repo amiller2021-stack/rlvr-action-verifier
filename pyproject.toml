@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rlvr-action-verifier"
+version = "0.1.0"
+description = "Deterministic H4 Action-Log Parity Auditor, Mechanical Tool-Output Compactor, and AST Arithmetic/Date Oracle for RLVR and Async GRPO."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["rlvr_verifier*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
